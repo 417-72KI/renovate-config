@@ -1,0 +1,11 @@
+{
+    "lockFileMaintenance": {
+        "minimumReleaseAge": null
+    },
+    "packageRules": [
+        {
+            "matchUpdateTypes": ["digest", "pinDigest", "lockFileMaintenance"],
+            "minimumReleaseAgeBehaviour": "timestamp-optional"
+        }
+    ]
+}
